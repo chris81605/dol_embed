@@ -1,4 +1,4 @@
-# DoL Embed v0.1.19
+# DoL Embed
 
 Degrees of Lewdity 內嵌模組管理工具，可將外部 ZIP 模組直接整合至已包含 ModLoader 的遊戲 HTML 本體。
 
@@ -22,8 +22,10 @@ Degrees of Lewdity 內嵌模組管理工具，可將外部 ZIP 模組直接整�
 建議將工具、遊戲本體及 `modList.json` 放在同一個資料夾，並於該目錄下執行：
 
 ```bash
-python dol_embed_v0.1.19.py
+python dol_embed.py
 ```
+
+腳本可自行重新命名，以下指令皆以 `dol_embed.py` 為例，請依實際檔名調整。
 
 預設遊戲檔名為 `Degrees of Lewdity.html`，若檔名或存放位置不同，可於工具內自行設定。
 
@@ -45,13 +47,13 @@ python dol_embed_v0.1.19.py
 查看指令及參數：
 
 ```bash
-python dol_embed_v0.1.19.py --help
+python dol_embed.py --help
 ```
 
 查看完整使用說明：
 
 ```bash
-python dol_embed_v0.1.19.py help
+python dol_embed.py help
 ```
 
 ## ⚠️ 重要注意事項
